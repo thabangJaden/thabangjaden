@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi there, I'm Thabang Maruma👋
 
-<!--
-**thabangJaden/thabangjaden** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Thabang Maruma
 
-Here are some ideas to get you started:
+I'm a bioinformatics researcher specializing in **RNA-seq, whole-genome sequencing (WGS), and functional genomics of immunodeficiencies**.  
+Currently completing my MSc project: Functional validation of a novel deletion in the ATM gene in a patient with Common Variable Immunodeficiency (CVID) in South Africa
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Pipelines & Tools
+- **RNA-seq Analysis Pipeline** — QC → Trimming → Alignment → Quantification → DE Analysis  
+- **WGS Variant Analysis Pipeline** — Alignment → Variant Calling → Annotation → Filtering  
+- **Functional Enrichment Scripts** — GO/KEGG analysis and data visualization in R  
+
+📁 See my repositories below for complete, reproducible workflows.
+
+🧬 *Interested in systems immunology and multi-omics data integration.*
+
